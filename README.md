@@ -302,8 +302,9 @@ docker run -p 8080:8080 \
 - **Railway**
 
 ---
-admin@gmail.com
-admin123
+
+**Email Address  - admin@gmail.com <br>**
+***Password - admin123**
 ## 📄 License
 
 This project is for educational purposes as part of a Semester 5 .NET course project.
