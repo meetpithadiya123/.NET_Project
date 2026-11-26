@@ -300,7 +300,8 @@ docker run -p 8080:8080 \
 - **Render** (free tier) with Monstar online DB
 - **Azure App Service**
 - **Railway**
-
+admin@gmail.com
+admin123
 ---
 
 ## 📄 License
