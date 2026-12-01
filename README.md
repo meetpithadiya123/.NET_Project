@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/urbancart-banner.svg" alt="UrbanCart 3D banner" width="100%" />
+<img src="urbancart-banner.svg" alt="UrbanCart 3D banner" width="100%" />
 
 <a href="https://github.com/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Full-stack+e-commerce+on+ASP.NET+Core+10+MVC;Customer+store+%2B+powerful+admin+dashboard;Secure+checkout+%E2%80%A2+Email+receipts+%E2%80%A2+Rate+limiting;Cloud-hosted+SQL+Server+with+EF+Core" alt="Typing animation" /></a>
 
