@@ -1,14 +1,41 @@
 <div align="center">
 
-# 🛒 UrbanCart — E-Commerce Web Application
+<img src="assets/urbancart-banner.svg" alt="UrbanCart 3D banner" width="100%" />
 
-**A full-stack e-commerce platform built with ASP.NET Core 10 MVC, Entity Framework Core, and Microsoft SQL Server (Monstar/online database deployment).**
+<a href="https://github.com/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Full-stack+e-commerce+on+ASP.NET+Core+10+MVC;Customer+store+%2B+powerful+admin+dashboard;Secure+checkout+%E2%80%A2+Email+receipts+%E2%80%A2+Rate+limiting;Cloud-hosted+SQL+Server+with+EF+Core" alt="Typing animation" /></a>
+
+<br />
+
+**A full-stack e-commerce platform built with ASP.NET Core 10 MVC, Entity Framework Core, and Microsoft SQL Server (Monstar online database).**
+
+<br />
 
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET_Core-MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://docs.microsoft.com/aspnet/core/)
-[![Entity Framework Core](https://img.shields.io/badge/EF_Core-10.0-512BD4?style=for-the-badge&logo=dotnet)](https://docs.microsoft.com/ef/core/)
+[![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET_Core-MVC-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white)](https://docs.microsoft.com/aspnet/core/)
+[![EF Core](https://img.shields.io/badge/EF_Core-10.0-EC4899?style=for-the-badge&logo=dotnet&logoColor=white)](https://docs.microsoft.com/ef/core/)
 [![SQL Server](https://img.shields.io/badge/SQL_Server-Monstar_Online_DB-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](#-deployment)
+
+<br />
+
+<a href="#-getting-started"><img src="https://img.shields.io/badge/🚀_GET_STARTED-7C3AED?style=for-the-badge&labelColor=2E1065" alt="Get Started" /></a>
+<a href="#-features"><img src="https://img.shields.io/badge/✨_FEATURES-EC4899?style=for-the-badge&labelColor=500724" alt="Features" /></a>
+<a href="#%EF%B8%8F-database-schema"><img src="https://img.shields.io/badge/🗄️_DATABASE-0EA5E9?style=for-the-badge&labelColor=082F49" alt="Database" /></a>
+<a href="#-security"><img src="https://img.shields.io/badge/🔒_SECURITY-10B981?style=for-the-badge&labelColor=064E3B" alt="Security" /></a>
+<a href="#-deployment"><img src="https://img.shields.io/badge/🌐_DEPLOY-F59E0B?style=for-the-badge&labelColor=451A03" alt="Deploy" /></a>
+
+<br /><br />
+
+<table>
+  <tr>
+    <td align="center" width="150"><h2>2</h2><sub><b>Panels<br/>Customer + Admin</b></sub></td>
+    <td align="center" width="150"><h2>9</h2><sub><b>Database<br/>Tables</b></sub></td>
+    <td align="center" width="150"><h2>26</h2><sub><b>Razor<br/>Views</b></sub></td>
+    <td align="center" width="150"><h2>120</h2><sub><b>Req/min<br/>Rate Limit</b></sub></td>
+    <td align="center" width="150"><h2>90</h2><sub><b>Min Session<br/>Timeout</b></sub></td>
+  </tr>
+</table>
 
 </div>
 
@@ -17,32 +44,55 @@
 ## 📌 Table of Contents
 
 - [About the Project](#-about-the-project)
+- [Shopping Flow](#-shopping-flow)
 - [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [Database Schema](#-database-schema)
+- [Tech Stack](#%EF%B8%8F-tech-stack)
+- [Database Schema](#%EF%B8%8F-database-schema)
 - [Project Structure](#-project-structure)
 - [Getting Started](#-getting-started)
-- [Configuration](#-configuration)
-- [Database Setup](#-database-setup)
+- [Configuration](#%EF%B8%8F-configuration)
+- [Database Setup](#%EF%B8%8F-database-setup)
 - [Email Service](#-email-service)
 - [Security](#-security)
 - [Screenshots](#-screenshots)
 - [Deployment](#-deployment)
+- [Demo Admin Access](#-demo-admin-access)
 - [License](#-license)
 
 ---
 
 ## 🧾 About the Project
 
-**UrbanCart** is a fully functional, production-ready e-commerce web application developed in **ASP.NET Core 10 MVC**. It features a complete customer-facing shopping experience alongside a powerful admin dashboard. The database is deployed online using **Monstar (online MS SQL Server hosting)**.
+**UrbanCart** is a fully functional e-commerce web application developed in **ASP.NET Core 10 MVC**. It features a complete customer-facing shopping experience alongside a powerful admin dashboard. The database is deployed online using **Monstar (online MS SQL Server hosting)**.
 
 > Built as a semester project demonstrating real-world full-stack .NET development with professional-grade architecture, security hardening, and email notification integration.
+
+### 🔄 Shopping Flow
+
+```mermaid
+flowchart LR
+    A["🏠 Browse<br/>search & filter"] --> B["🛒 Add to Cart<br/>AJAX"]
+    B --> C["💳 Checkout<br/>shipping + payment"]
+    C --> D["✅ Order Confirmed<br/>unique TXN ID"]
+    D --> E["📧 Email Receipt<br/>Brevo / SMTP"]
+    D --> F["🛠️ Admin updates status<br/>Placed → Shipped → Completed"]
+
+    style A fill:#7C3AED,stroke:#5B21B6,color:#fff
+    style B fill:#A855F7,stroke:#7E22CE,color:#fff
+    style C fill:#EC4899,stroke:#BE185D,color:#fff
+    style D fill:#10B981,stroke:#047857,color:#fff
+    style E fill:#0EA5E9,stroke:#0369A1,color:#fff
+    style F fill:#F59E0B,stroke:#B45309,color:#fff
+```
 
 ---
 
 ## ✨ Features
 
-### 🛍️ Customer Panel
+<div align="center">
+  <img src="https://img.shields.io/badge/🛍️_CUSTOMER_PANEL-SHOP_•_PAY_•_TRACK-7C3AED?style=for-the-badge&labelColor=2E1065" alt="Customer Panel" />
+</div>
+
 | Feature | Description |
 |---|---|
 | 🔐 Registration & Login | Secure session-based authentication with duplicate email prevention |
@@ -58,7 +108,12 @@
 | 💬 Feedback | Submit feedback / contact form |
 | ℹ️ About Page | Store information page |
 
-### 🛠️ Admin Panel
+<br />
+
+<div align="center">
+  <img src="https://img.shields.io/badge/🛠️_ADMIN_PANEL-MANAGE_•_ANALYZE_•_CONTROL-EC4899?style=for-the-badge&labelColor=500724" alt="Admin Panel" />
+</div>
+
 | Feature | Description |
 |---|---|
 | 🔐 Admin Login / Logout | Session-protected dashboard access |
@@ -114,9 +169,63 @@ tbl_order_item     → Individual order line items (linked to order & product)
 - `OrderItem` → `Order` (Many-to-One, Cascade Delete)
 - `OrderItem` → `Product` (Many-to-One, Restrict Delete)
 
+<details>
+<summary><strong>📐 View Relationship Diagram</strong></summary>
+
+<br />
+
+```mermaid
+erDiagram
+    CATEGORY ||--o{ PRODUCT : groups
+    CUSTOMER ||--o{ ORDER : places
+    CUSTOMER ||--o{ CART : owns
+    PRODUCT ||--o{ CART : "added to"
+    ORDER ||--|{ ORDER_ITEM : contains
+    PRODUCT ||--o{ ORDER_ITEM : "sold as"
+
+    CATEGORY {
+        int Id PK
+        string Name
+    }
+    PRODUCT {
+        int Id PK
+        int CategoryId FK
+        string Name
+        decimal Price
+    }
+    CUSTOMER {
+        int Id PK
+        string Name
+        string Email
+    }
+    CART {
+        int Id PK
+        int CustomerId FK
+        int ProductId FK
+        int Status
+    }
+    ORDER {
+        int Id PK
+        int CustomerId FK
+        decimal Total
+        string Status
+    }
+    ORDER_ITEM {
+        int Id PK
+        int OrderId FK
+        int ProductId FK
+        int Quantity
+    }
+```
+
+</details>
+
 ---
 
 ## 📁 Project Structure
+
+<details>
+<summary><strong>Click to view full directory tree</strong></summary>
 
 ```
 E-Commerce-Website/
@@ -148,14 +257,21 @@ E-Commerce-Website/
 │   ├── product_images/           # Uploaded product images (GUID-named)
 │   ├── website/                  # Custom CSS, JS, SVG banners
 │   └── lib/                      # Bootstrap 5, jQuery, jQuery Validation
+├── assets/
+│   └── urbancart-banner.svg      # README 3D banner
 ├── appsettings.json              # Connection string + email config
 ├── Program.cs                    # App startup, middleware, DI registration
 └── Dockerfile                    # Container deployment support
 ```
 
+</details>
+
 ---
 
 ## 🚀 Getting Started
+
+> [!TIP]
+> **Quick Summary:** Install .NET 10 SDK ➔ set your connection string ➔ `dotnet ef database update` ➔ `dotnet run`.
 
 ### Prerequisites
 
@@ -197,7 +313,8 @@ Open `appsettings.json` and update with your **Monstar online database** connect
 }
 ```
 
-> ⚠️ **Never commit real credentials to GitHub.** Use environment variables or [.NET User Secrets](https://docs.microsoft.com/aspnet/core/security/app-secrets) for local development.
+> [!WARNING]
+> **Never commit real credentials to GitHub.** Use environment variables or [.NET User Secrets](https://docs.microsoft.com/aspnet/core/security/app-secrets) for local development.
 
 ---
 
@@ -233,11 +350,11 @@ This will create all 9 tables automatically on your Monstar online SQL Server da
 
 UrbanCart sends **automated HTML order confirmation emails** after successful payment.
 
-### How it works:
+### How it works
 1. **Primary**: Brevo (Sendinblue) HTTPS API — used when `EmailSettings:ApiKey` is configured *(recommended for cloud/Render deployment, port 443, never blocked)*
 2. **Fallback**: Direct SMTP via Gmail — used locally when no API key is set
 
-### Email Features:
+### Email Features
 - 🎨 Fully styled HTML email template with UrbanCart branding
 - 📋 Order details table (product name, qty, unit price, subtotal)
 - 💰 Total amount with FREE shipping highlight
@@ -267,16 +384,19 @@ UrbanCart implements multiple layers of security hardening:
 
 ## 📸 Screenshots
 
-> *(Add your screenshots here)*
+> *(Add your screenshots to `docs/screenshots/` and replace the placeholders below)*
 
-| Page | Preview |
-|---|---|
-| 🏠 Home / Product Listing | `screenshot-home.png` |
-| 🛒 Shopping Cart | `screenshot-cart.png` |
-| 💳 Checkout | `screenshot-checkout.png` |
-| ✅ Order Success | `screenshot-order-success.png` |
-| 📊 Admin Dashboard | `screenshot-admin-dashboard.png` |
-| 💳 Admin Payments | `screenshot-admin-payments.png` |
+| 🏠 Home / Product Listing | 🛒 Shopping Cart |
+|:---:|:---:|
+| `screenshot-home.png` | `screenshot-cart.png` |
+
+| 💳 Checkout | ✅ Order Success |
+|:---:|:---:|
+| `screenshot-checkout.png` | `screenshot-order-success.png` |
+
+| 📊 Admin Dashboard | 💳 Admin Payments |
+|:---:|:---:|
+| `screenshot-admin-dashboard.png` | `screenshot-admin-payments.png` |
 
 ---
 
@@ -303,8 +423,18 @@ docker run -p 8080:8080 \
 
 ---
 
-**Email Address  - admin@gmail.com <br>**
-***Password - admin123**
+## 🔑 Demo Admin Access
+
+| Field | Value |
+|:---|:---|
+| **Email** | `admin@gmail.com` |
+| **Password** | `admin123` |
+
+> [!CAUTION]
+> These are demo credentials for evaluation only. Change them before exposing the app publicly.
+
+---
+
 ## 📄 License
 
 This project is for educational purposes as part of a Semester 5 .NET course project.
@@ -316,5 +446,9 @@ This project is for educational purposes as part of a Semester 5 .NET course pro
 **Made with ❤️ using ASP.NET Core 10 MVC**
 
 ⭐ Star this repo if you found it useful!
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:F59E0B,50:EC4899,100:7C3AED&section=footer" alt="footer wave" width="100%" />
 
 </div>
