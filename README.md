@@ -381,7 +381,7 @@ UrbanCart implements multiple layers of security hardening:
 | **DB Transaction Safety** | `BeginTransactionAsync()` with rollback on payment failure |
 
 ---
-
+```
 
 ## 🌐 Deployment
 
