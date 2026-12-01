@@ -397,13 +397,6 @@ docker run -p 8080:8080 \
   -e ConnectionStrings__myconnection="YOUR_MONSTAR_CONNECTION_STRING" \
   -e EmailSettings__ApiKey="YOUR_BREVO_API_KEY" \
   urbancart
-```
-
-### Recommended Platforms
-- **Render** (free tier) with Monstar online DB
-- **Azure App Service**
-- **Railway**
-
 ---
 
 ## 🔑 Demo Admin Access
