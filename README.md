@@ -380,8 +380,8 @@ UrbanCart implements multiple layers of security hardening:
 | **Server Header Removal** | `Server` and `X-Powered-By` headers stripped from responses |
 | **DB Transaction Safety** | `BeginTransactionAsync()` with rollback on payment failure |
 
----
 ```
+---
 
 ## 🌐 Deployment
 
