@@ -2,7 +2,7 @@
 
 <img src="E-Commerce-Website/urbancart-banner.svg" alt="UrbanCart 3D banner" width="100%" />
 
-<a href="https://github.com/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Full-stack+e-commerce+on+ASP.NET+Core+10+MVC;Customer+store+%2B+powerful+admin+dashboard;Secure+checkout+%E2%80%A2+Email+receipts+%E2%80%A2+Rate+limiting;Cloud-hosted+SQL+Server+with+EF+Core" alt="Typing animation" /></a>
+<a href="[https://github.com/](https://github.com/)"><img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Full-stack+e-commerce+on+ASP.NET+Core+10+MVC;Customer+store+%2B+powerful+admin+dashboard;Secure+checkout+%E2%80%A2+Email+receipts+%E2%80%A2+Rate+limiting;Cloud-hosted+SQL+Server+with+EF+Core](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Full-stack+e-commerce+on+ASP.NET+Core+10+MVC;Customer+store+%2B+powerful+admin+dashboard;Secure+checkout+%E2%80%A2+Email+receipts+%E2%80%A2+Rate+limiting;Cloud-hosted+SQL+Server+with+EF+Core)" alt="Typing animation" /></a>
 
 <br />
 
@@ -19,11 +19,11 @@
 
 <br />
 
-<a href="#-getting-started"><img src="https://img.shields.io/badge/🚀_GET_STARTED-7C3AED?style=for-the-badge&labelColor=2E1065" alt="Get Started" /></a>
-<a href="#-features"><img src="https://img.shields.io/badge/✨_FEATURES-EC4899?style=for-the-badge&labelColor=500724" alt="Features" /></a>
-<a href="#%EF%B8%8F-database-schema"><img src="https://img.shields.io/badge/🗄️_DATABASE-0EA5E9?style=for-the-badge&labelColor=082F49" alt="Database" /></a>
-<a href="#-security"><img src="https://img.shields.io/badge/🔒_SECURITY-10B981?style=for-the-badge&labelColor=064E3B" alt="Security" /></a>
-<a href="#-deployment"><img src="https://img.shields.io/badge/🌐_DEPLOY-F59E0B?style=for-the-badge&labelColor=451A03" alt="Deploy" /></a>
+<a href="#-getting-started"><img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🚀_GET_STARTED-7C3AED?style=for-the-badge&labelColor=2E1065" alt="Get Started" /></a>
+<a href="#-features"><img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)✨_FEATURES-EC4899?style=for-the-badge&labelColor=500724" alt="Features" /></a>
+<a href="#%EF%B8%8F-database-schema"><img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🗄️_DATABASE-0EA5E9?style=for-the-badge&labelColor=082F49" alt="Database" /></a>
+<a href="#-security"><img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🔒_SECURITY-10B981?style=for-the-badge&labelColor=064E3B" alt="Security" /></a>
+<a href="#-deployment"><img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🌐_DEPLOY-F59E0B?style=for-the-badge&labelColor=451A03" alt="Deploy" /></a>
 
 <br /><br />
 
@@ -54,9 +54,7 @@
 - [Database Setup](#%EF%B8%8F-database-setup)
 - [Email Service](#-email-service)
 - [Security](#-security)
-- [Screenshots](#-screenshots)
 - [Deployment](#-deployment)
-- [Demo Admin Access](#-demo-admin-access)
 - [License](#-license)
 
 ---
@@ -90,7 +88,7 @@ flowchart LR
 ## ✨ Features
 
 <div align="center">
-  <img src="https://img.shields.io/badge/🛍️_CUSTOMER_PANEL-SHOP_•_PAY_•_TRACK-7C3AED?style=for-the-badge&labelColor=2E1065" alt="Customer Panel" />
+  <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🛍️_CUSTOMER_PANEL-SHOP_•_PAY_•_TRACK-7C3AED?style=for-the-badge&labelColor=2E1065" alt="Customer Panel" />
 </div>
 
 | Feature | Description |
@@ -111,7 +109,7 @@ flowchart LR
 <br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/🛠️_ADMIN_PANEL-MANAGE_•_ANALYZE_•_CONTROL-EC4899?style=for-the-badge&labelColor=500724" alt="Admin Panel" />
+  <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🛠️_ADMIN_PANEL-MANAGE_•_ANALYZE_•_CONTROL-EC4899?style=for-the-badge&labelColor=500724" alt="Admin Panel" />
 </div>
 
 | Feature | Description |
@@ -380,7 +378,6 @@ UrbanCart implements multiple layers of security hardening:
 | **Server Header Removal** | `Server` and `X-Powered-By` headers stripped from responses |
 | **DB Transaction Safety** | `BeginTransactionAsync()` with rollback on payment failure |
 
-```
 ---
 
 ## 🌐 Deployment
@@ -415,6 +412,6 @@ This project is for educational purposes as part of a Semester 5 .NET course pro
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:F59E0B,50:EC4899,100:7C3AED&section=footer" alt="footer wave" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:F59E0B,50:EC4899,100:7C3AED&section=footer](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:F59E0B,50:EC4899,100:7C3AED&section=footer)" alt="footer wave" width="100%" />
 
 </div>
