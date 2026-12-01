@@ -382,23 +382,6 @@ UrbanCart implements multiple layers of security hardening:
 
 ---
 
-## 📸 Screenshots
-
-> *(Add your screenshots to `docs/screenshots/` and replace the placeholders below)*
-
-| 🏠 Home / Product Listing | 🛒 Shopping Cart |
-|:---:|:---:|
-| `screenshot-home.png` | `screenshot-cart.png` |
-
-| 💳 Checkout | ✅ Order Success |
-|:---:|:---:|
-| `screenshot-checkout.png` | `screenshot-order-success.png` |
-
-| 📊 Admin Dashboard | 💳 Admin Payments |
-|:---:|:---:|
-| `screenshot-admin-dashboard.png` | `screenshot-admin-payments.png` |
-
----
 
 ## 🌐 Deployment
 
