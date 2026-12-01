@@ -386,7 +386,7 @@ UrbanCart implements multiple layers of security hardening:
 ## 🌐 Deployment
 
 ### Database
-- **Monstar Online SQL Server** — connect via the provided connection string in `appsettings.json` (or environment variable `ConnectionStrings__myconnection`)
+- **Monstar Online SQL Server** — connect via the provided connection string in `appsettings.json` (or environment variable `ConnectionStrings__myconnection`).
 
 ### Application (Docker)
 A `Dockerfile` is included for containerized deployment:
@@ -397,17 +397,7 @@ docker run -p 8080:8080 \
   -e ConnectionStrings__myconnection="YOUR_MONSTAR_CONNECTION_STRING" \
   -e EmailSettings__ApiKey="YOUR_BREVO_API_KEY" \
   urbancart
----
-
-## 🔑 Demo Admin Access
-
-| Field | Value |
-|:---|:---|
-| **Email** | `admin@gmail.com` |
-| **Password** | `admin123` |
-
-> [!CAUTION]
-> These are demo credentials for evaluation only. Change them before exposing the app publicly.
+```
 
 ---
 
