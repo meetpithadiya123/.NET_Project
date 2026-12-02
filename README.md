@@ -6,7 +6,7 @@
 
 <br />
 
-**A full-stack e-commerce platform built with ASP.NET Core 10 MVC, Entity Framework Core, and Microsoft SQL Server (Monstar online database).**
+**A full-stack e-commerce platform built with ASP.NET Core 10 MVC, Entity Framework Core, and Microsoft SQL Server (Monstar ASP .NET online database).**
 
 <br />
 
